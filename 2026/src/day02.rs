@@ -74,8 +74,6 @@ fn part2(input: &str) -> u32 {
     let mut chars: Vec<char> = input.chars().collect();
     chars.sort_by_key(|k| rank(*k));
     let input: String = chars.into_iter().rev().collect();
-    let length = input.len();
-    println!("{length}");
     part1(&input)
 }
 
