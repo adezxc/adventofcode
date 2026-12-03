@@ -96,8 +96,8 @@ mod tests {
     fn part2_on_sample() {
         let lines: Vec<&str> = TEST_INPUT.split("\n").collect();
 
-        assert_eq!(run(lines[0]).1, "0");
-        assert_eq!(run(lines[1]).1, "0");
-        assert_eq!(run(lines[2]).1, "0");
+        assert_eq!(run(lines[0]).1, "31");
+        assert_eq!(run(lines[1]).1, "31");
+        assert_eq!(run(lines[2]).1, "35");
     }
 }

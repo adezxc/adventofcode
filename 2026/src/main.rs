@@ -1,5 +1,6 @@
 mod day01;
 mod day02;
+mod day03;
 
 use std::path::{Path, PathBuf};
 use std::process::exit;
@@ -36,6 +37,7 @@ fn solve(day: u32, input: &str) -> (String, String) {
     match day {
         01 => day01::run(input),
         02 => day02::run(input),
+        03 => day03::run(input),
         _ => {
             eprintln!("day {day} not implemented yet");
             exit(1);
